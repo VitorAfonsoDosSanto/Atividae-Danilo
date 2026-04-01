@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+}
+
+h1 {
+  text-align: center;
+}
+
+button {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+.post {
+  background: white;
+  padding: 15px;
+  margin: 10px auto;
+  max-width: 600px;
+  border-radius: 8px;
+}
